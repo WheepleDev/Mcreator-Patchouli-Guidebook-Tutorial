@@ -1,0 +1,20 @@
+{
+  "bookGuiScale": 0,
+  "clickedVisualize": false,
+  "bookData": {
+    "guidebooktutorial:guide": {
+      "viewedEntries": [
+        "guidebooktutorial:test/test_entry"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "guidebooktutorial:tutorialguide": {
+      "viewedEntries": [
+        "guidebooktutorial:test/test_entry"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    }
+  }
+}

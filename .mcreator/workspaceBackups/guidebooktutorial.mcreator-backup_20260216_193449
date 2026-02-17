@@ -1,0 +1,71 @@
+{
+  "mod_elements": [
+    {
+      "name": "Idk",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "idk",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Uhhh",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "uhhh",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/guidebooktutorial/models/item/uhhh.json",
+          "src/main/java/net/mcreator/guidebooktutorial/item/UhhhItem.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item_group.guidebooktutorial.idk": "Idk",
+      "item.guidebooktutorial.uhhh": "Uhhh"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/guidebooktutorial/init/GuidebooktutorialModTabs.java",
+      "src/main/java/net/mcreator/guidebooktutorial/GuidebooktutorialMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/guidebooktutorial/init/GuidebooktutorialModItems.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "guidebooktutorial",
+    "modName": "GuidebookTutorial",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [
+      "patchouli"
+    ],
+    "dependencies": [
+      "patchouli"
+    ],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.guidebooktutorial"
+  },
+  "mcreatorVersion": 202500338713
+}
